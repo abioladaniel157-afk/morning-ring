@@ -1,0 +1,11 @@
+{
+  "contracts": [
+    {
+      "name": "MorningRing0186",
+      "args": {
+        "gd_": "${GOODDOLLAR}",
+        "publisher_": "${DEPLOYER}"
+      }
+    }
+  ]
+}
